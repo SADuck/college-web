@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Savory Bites</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .team-card {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--primary-color);
+            object-fit: cover;
+            margin: 0 auto 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-egg-fried"></i> Savory Bites
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="add-recipe.html">Submit Recipe</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="text-center text-white d-flex align-items-center justify-content-center"
+        style="height: 50vh; background: linear-gradient(to right, #1a1a1a, #000);">
+        <div>
+            <h1 class="display-3 fw-bold text-gold">The Passion Behind the Plate</h1>
+            <p class="lead mt-3">We are a team of students passionate about web dev and good food.</p>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Our Mission</h2>
+                <p class="fs-5">Savory Bites was created to bring people together through the love of cooking. We
+                    believe that everyone can be a gourmet chef with the right guidance and inspiration. This project is
+                    part of our Web Development course.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Meet the Team</h2>
+        <div class="row g-4 justify-content-center">
+
+            <!-- Member 1: Leader -->
+            <div class="col-md-4 col-lg-3">
+                <div class="card team-card text-center p-4 h-100">
+                    <img src="https://ui-avatars.com/api/?name=Saleh+Ahmed&background=d4af37&color=fff" class="avatar"
+                        alt="Saleh Ahmed">
+                    <h4 class="text-light">صالح احمد صالح خليل احمد</h4>
+                    <p class="text-warning small mb-1">2420628</p>
+                    <p class="text-light small">Team Leader & Lead Developer</p>
+                    <p class="card-text small text-white-50">Supervised the project and led the JavaScript development.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Member 2: UI/UX -->
+            <div class="col-md-4 col-lg-3">
+                <div class="card team-card text-center p-4 h-100">
+                    <img src="https://ui-avatars.com/api/?name=Haidy+Ahmed&background=d4af37&color=fff" class="avatar"
+                        alt="Haidy Ahmed">
+                    <h4 class="text-light">هايدى احمد صالح الجوهرى</h4>
+                    <p class="text-warning small mb-1">2421388</p>
+                    <p class="text-light small">UI/UX Designer</p>
+                    <p class="card-text small text-white-50">Responsible for the website's layout and visual design.</p>
+                </div>
+            </div>
+
+            <!-- Member 3: Content -->
+            <div class="col-md-4 col-lg-3">
+                <div class="card team-card text-center p-4 h-100">
+                    <img src="https://ui-avatars.com/api/?name=Mahmoud+Mohsen&background=d4af37&color=fff"
+                        class="avatar" alt="Mahmoud Mohsen">
+                    <h4 class="text-light">محمود محسن احمد محمد</h4>
+                    <p class="text-warning small mb-1">2421142</p>
+                    <p class="text-light small">Content Manager</p>
+                    <p class="card-text small text-white-50">Managed and curated the recipe content.</p>
+                </div>
+            </div>
+
+            <!-- Member 4: QA -->
+            <div class="col-md-4 col-lg-3">
+                <div class="card team-card text-center p-4 h-100">
+                    <img src="https://ui-avatars.com/api/?name=Jana+Hesham&background=d4af37&color=fff" class="avatar"
+                        alt="Jana Hesham">
+                    <h4 class="text-light">جانا هشام سيد</h4>
+                    <p class="text-warning small mb-1">2420308</p>
+                    <p class="text-light small">QA Specialist</p>
+                    <p class="card-text small text-white-50">Tested the website to ensure everything works correctly.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Member 5: Researcher -->
+            <div class="col-md-4 col-lg-3">
+                <div class="card team-card text-center p-4 h-100">
+                    <img src="https://ui-avatars.com/api/?name=Rahma+Mohamed&background=d4af37&color=fff" class="avatar"
+                        alt="Rahma Mohamed">
+                    <h4 class="text-light">رحمة محمد عبدالسالم محمد</h4>
+                    <p class="text-warning small mb-1">2420435</p>
+                    <p class="text-light small">Researcher</p>
+                    <p class="card-text small text-white-50">Researched recipes and food data for the project.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <h3 class="fw-bold text-warning mb-3">Savory Bites</h3>
+            <p>Made with <i class="bi bi-heart-fill text-danger"></i> by the Savory Bites Team</p>
+            <p class="mt-4 text-muted small">&copy; 2024 Savory Bites. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
